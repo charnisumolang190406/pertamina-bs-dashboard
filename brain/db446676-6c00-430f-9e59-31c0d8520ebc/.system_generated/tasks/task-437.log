@@ -1,0 +1,1241 @@
+
+> pertamina-dashboard@0.0.0 dev
+> vite
+
+
+  VITE v8.0.16  ready in 698 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+12.18.40 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+12.18.40 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+12.18.40 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+12.18.40 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+12.18.40 [vite] (client) [console.warn] MySQL sync failed (offline/local mode): calendar_events SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+12.18.40 [vite] (client) [console.warn] MySQL sync failed (offline/local mode): stok SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+12.18.40 [vite] (client) [console.warn] MySQL sync failed (offline/local mode): hc_mutations SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+12.18.40 [vite] (client) [console.warn] MySQL sync failed (offline/local mode): hc_tad SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+12.18.40 [vite] (client) [console.warn] MySQL sync failed (offline/local mode): hc_retired SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+12.18.40 [vite] (client) [console.warn] MySQL sync failed (offline/local mode): alat_berat SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+12.18.40 [vite] (client) [console.warn] MySQL sync failed (offline/local mode): perbaikan SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+12.18.40 [vite] (client) [console.warn] MySQL sync failed (offline/local mode): lembur_tad SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+12.18.40 [vite] (client) [console.warn] MySQL sync failed (offline/local mode): budget_details SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+12.18.40 [vite] (client) [console.warn] MySQL DB not initialized or local development server. Using local storage: SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+12.18.40 [vite] (client) [console.warn] MySQL DB not initialized or local development server. Using local storage: SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+12.18.43 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+12.18.43 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+12.18.43 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+12.18.43 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+12.18.43 [vite] (client) [console.warn] MySQL DB not initialized or local development server. Using local storage: SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+12.18.43 [vite] (client) [console.warn] MySQL DB not initialized or local development server. Using local storage: SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+12.18.51 [vite] (client) [console.warn] MySQL DB not initialized or local development server. Using local storage: SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+12.18.51 [vite] (client) [console.warn] MySQL DB not initialized or local development server. Using local storage: SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+12.19.20 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+12.19.20 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+12.19.20 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+12.19.20 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+12.24.18 [vite] (client) hmr update /src/App.jsx, /src/index.css
+12.24.32 [vite] (client) hmr update /src/App.jsx, /src/index.css
+12.24.51 [vite] (client) hmr update /src/App.jsx, /src/index.css
+12.25.07 [vite] (client) hmr update /src/App.jsx, /src/index.css
+12.27.45 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+12.27.45 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+12.27.45 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+12.27.45 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+12.27.45 [vite] (client) [console.warn] MySQL sync failed (offline/local mode): users SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+12.27.45 [vite] (client) [console.warn] MySQL DB not initialized or local development server. Using local storage: SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+12.27.45 [vite] (client) [console.warn] MySQL sync failed (offline/local mode): users SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+12.27.45 [vite] (client) [console.warn] MySQL sync failed (offline/local mode): users SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+12.27.47 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+12.27.47 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+12.27.47 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+12.27.47 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+12.27.47 [vite] (client) [console.warn] MySQL DB not initialized or local development server. Using local storage: SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+12.27.47 [vite] (client) [console.warn] MySQL DB not initialized or local development server. Using local storage: SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+12.27.51 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+12.27.51 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+12.27.51 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+12.27.51 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+12.27.51 [vite] (client) [console.warn] MySQL DB not initialized or local development server. Using local storage: SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+12.27.51 [vite] (client) [console.warn] MySQL DB not initialized or local development server. Using local storage: SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+12.27.57 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+12.27.57 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+12.27.57 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+12.27.57 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+12.27.57 [vite] (client) [console.warn] MySQL DB not initialized or local development server. Using local storage: SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+12.27.57 [vite] (client) [console.warn] MySQL DB not initialized or local development server. Using local storage: SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+12.29.31 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+12.29.31 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+12.29.31 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+12.29.31 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+12.29.31 [vite] (client) [console.warn] MySQL DB not initialized or local development server. Using local storage: SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+12.29.31 [vite] (client) [console.warn] MySQL DB not initialized or local development server. Using local storage: SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+12.59.09 [vite] (client) [console.warn] MySQL sync failed (offline/local mode): budget_details SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+12.59.09 [vite] (client) [console.warn] Database MySQL save failed (offline/local mode): SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+12.59.09 [vite] (client) [console.warn] MySQL sync failed (offline/local mode): upload_archive SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+12.59.09 [vite] (client) [console.warn] Database MySQL save failed (offline/local mode): SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+12.59.14 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+12.59.14 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+12.59.14 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+12.59.14 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+12.59.14 [vite] (client) [console.warn] MySQL DB not initialized or local development server. Using local storage: SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+12.59.14 [vite] (client) [console.warn] MySQL DB not initialized or local development server. Using local storage: SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.00.29 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.00.29 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.00.29 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.00.29 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.00.29 [vite] (client) [console.warn] MySQL DB not initialized or local development server. Using local storage: SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.00.29 [vite] (client) [console.warn] MySQL DB not initialized or local development server. Using local storage: SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.00.39 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.00.39 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.00.39 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.00.39 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.00.39 [vite] (client) [console.warn] MySQL DB not initialized or local development server. Using local storage: SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.00.39 [vite] (client) [console.warn] MySQL DB not initialized or local development server. Using local storage: SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.00.51 [vite] (client) hmr update /src/App.jsx, /src/index.css
+13.01.10 [vite] (client) hmr update /src/App.jsx, /src/index.css
+13.01.11 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.01.11 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.01.11 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.01.11 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.01.11 [vite] (client) [console.warn] MySQL DB not initialized or local development server. Using local storage: SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.01.31 [vite] (client) hmr update /src/App.jsx, /src/index.css
+13.01.53 [vite] (client) hmr update /src/App.jsx, /src/index.css
+13.02.13 [vite] (client) hmr update /src/App.jsx, /src/index.css
+13.02.30 [vite] (client) hmr update /src/App.jsx, /src/index.css
+13.08.49 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.08.49 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.08.49 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.08.49 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.08.49 [vite] (client) [console.warn] MySQL DB not initialized or local development server. Using local storage: SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.08.49 [vite] (client) [console.warn] MySQL DB not initialized or local development server. Using local storage: SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.09.58 [vite] (client) [console.warn] MySQL sync failed (offline/local mode): budget_details SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.09.58 [vite] (client) [console.warn] Database MySQL save failed (offline/local mode): SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.10.28 [vite] (client) [console.warn] MySQL sync failed (offline/local mode): budget_details SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.10.28 [vite] (client) [console.warn] Database MySQL save failed (offline/local mode): SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.10.32 [vite] (client) [console.warn] MySQL sync failed (offline/local mode): budget_details SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.10.32 [vite] (client) [console.warn] Database MySQL save failed (offline/local mode): SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.10.38 [vite] (client) [console.warn] MySQL sync failed (offline/local mode): budget_details SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.10.38 [vite] (client) [console.warn] Database MySQL save failed (offline/local mode): SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.11.03 [vite] (client) hmr update /src/App.jsx, /src/index.css
+13.11.11 [vite] (client) hmr update /src/App.jsx, /src/index.css
+13.11.23 [vite] (client) hmr update /src/App.jsx, /src/index.css
+13.11.51 [vite] (client) hmr update /src/App.jsx, /src/index.css
+13.13.37 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.13.37 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.13.37 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.13.37 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.13.37 [vite] (client) [console.warn] MySQL DB not initialized or local development server. Using local storage: SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.13.37 [vite] (client) [console.warn] MySQL DB not initialized or local development server. Using local storage: SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.14.33 [vite] (client) [console.warn] MySQL sync failed (offline/local mode): users SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.14.33 [vite] (client) [console.warn] MySQL sync failed (offline/local mode): calendar_events SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.14.33 [vite] (client) [console.warn] MySQL sync failed (offline/local mode): mom SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.14.33 [vite] (client) [console.warn] MySQL sync failed (offline/local mode): scm SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.14.33 [vite] (client) [console.warn] MySQL sync failed (offline/local mode): arsip SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.14.33 [vite] (client) [console.warn] MySQL sync failed (offline/local mode): assets SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.14.33 [vite] (client) [console.warn] MySQL sync failed (offline/local mode): stok SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.14.33 [vite] (client) [console.warn] MySQL sync failed (offline/local mode): hc_mutations SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.14.33 [vite] (client) [console.warn] MySQL sync failed (offline/local mode): hc_tad SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.14.33 [vite] (client) [console.warn] MySQL sync failed (offline/local mode): hc_retired SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.14.33 [vite] (client) [console.warn] MySQL sync failed (offline/local mode): alat_berat SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.14.33 [vite] (client) [console.warn] MySQL sync failed (offline/local mode): perbaikan SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.14.33 [vite] (client) [console.warn] MySQL sync failed (offline/local mode): lembur_tad SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.14.33 [vite] (client) [console.warn] MySQL sync failed (offline/local mode): budget_details SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.14.33 [vite] (client) [console.warn] MySQL DB not initialized or local development server. Using local storage: SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.14.33 [vite] (client) [console.warn] MySQL DB not initialized or local development server. Using local storage: SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.15.37 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.15.37 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.15.37 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.15.37 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.15.37 [vite] (client) [console.warn] MySQL DB not initialized or local development server. Using local storage: SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.15.37 [vite] (client) [console.warn] MySQL DB not initialized or local development server. Using local storage: SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.16.10 [vite] (client) [console.warn] MySQL sync failed (offline/local mode): mom SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.16.10 [vite] (client) [console.warn] Database MySQL save failed (offline/local mode): SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.16.27 [vite] (client) [console.error] Error changing worksheet: TypeError: Cannot read properties of undefined (reading 'startsWith')
+    at http://localhost:5173/src/App.jsx?t=1782364311473:1020:68
+    at Array.some (<anonymous>)
+    at http://localhost:5173/src/App.jsx?t=1782364311473:1020:54
+    at Array.findIndex (<anonymous>)
+    at http://localhost:5173/src/App.jsx?t=1782364311473:1020:28
+    at Array.forEach (<anonymous>)
+    at getBestIndices (http://localhost:5173/src/App.jsx?t=1782364311473:1014:21)
+    at handleSheetChange (http://localhost:5173/src/App.jsx?t=1782364311473:3082:24)
+    at onClick (http://localhost:5173/src/App.jsx?t=1782364311473:14593:27)
+    at executeDispatch (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=a59fa8a0:9140:5)
+13.16.32 [vite] (client) [console.error] Error changing worksheet: TypeError: Cannot read properties of undefined (reading 'startsWith')
+    at http://localhost:5173/src/App.jsx?t=1782364311473:1020:68
+    at Array.some (<anonymous>)
+    at http://localhost:5173/src/App.jsx?t=1782364311473:1020:54
+    at Array.findIndex (<anonymous>)
+    at http://localhost:5173/src/App.jsx?t=1782364311473:1020:28
+    at Array.forEach (<anonymous>)
+    at getBestIndices (http://localhost:5173/src/App.jsx?t=1782364311473:1014:21)
+    at handleSheetChange (http://localhost:5173/src/App.jsx?t=1782364311473:3082:24)
+    at onClick (http://localhost:5173/src/App.jsx?t=1782364311473:14593:27)
+    at executeDispatch (http://localhost:5173/node_modules/.vite/deps/react-dom_client.js?v=a59fa8a0:9140:5)
+13.17.01 [vite] (client) [console.warn] MySQL sync failed (offline/local mode): budget_details SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.17.01 [vite] (client) [console.warn] Database MySQL save failed (offline/local mode): SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.17.01 [vite] (client) [console.warn] MySQL sync failed (offline/local mode): upload_archive SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.17.01 [vite] (client) [console.warn] Database MySQL save failed (offline/local mode): SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.17.14 [vite] (client) [console.error] Excel parse error: TypeError: Cannot read properties of undefined (reading 'startsWith')
+    at http://localhost:5173/src/App.jsx?t=1782364311473:1020:68
+    at Array.some (<anonymous>)
+    at http://localhost:5173/src/App.jsx?t=1782364311473:1020:54
+    at Array.findIndex (<anonymous>)
+    at http://localhost:5173/src/App.jsx?t=1782364311473:1020:28
+    at Array.forEach (<anonymous>)
+    at getBestIndices (http://localhost:5173/src/App.jsx?t=1782364311473:1014:21)
+    at reader.onload (http://localhost:5173/src/App.jsx?t=1782364311473:2989:26)
+13.17.49 [vite] (client) [console.warn] MySQL sync failed (offline/local mode): budget_details SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.17.49 [vite] (client) [console.warn] Database MySQL save failed (offline/local mode): SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.18.15 [vite] (client) hmr update /src/App.jsx, /src/index.css
+13.18.15 [vite] (client) hmr update /src/App.jsx, /src/index.css
+13.18.38 [vite] (client) hmr update /src/App.jsx, /src/index.css
+13.19.04 [vite] (client) hmr update /src/App.jsx, /src/index.css
+13.23.23 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.23.23 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.23.23 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.23.23 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.23.24 [vite] (client) [console.warn] MySQL DB not initialized or local development server. Using local storage: SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.23.24 [vite] (client) [console.warn] MySQL DB not initialized or local development server. Using local storage: SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.25.43 [vite] (client) hmr update /src/App.jsx, /src/index.css
+13.25.43 [vite] (client) hmr update /src/App.jsx, /src/index.css
+13.27.14 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.27.14 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.27.14 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.27.14 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.27.14 [vite] (client) [console.warn] MySQL DB not initialized or local development server. Using local storage: SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.27.14 [vite] (client) [console.warn] MySQL DB not initialized or local development server. Using local storage: SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.27.48 [vite] (client) [console.warn] MySQL sync failed (offline/local mode): budget_details SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.27.48 [vite] (client) [console.warn] Database MySQL save failed (offline/local mode): SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.27.48 [vite] (client) [console.warn] MySQL sync failed (offline/local mode): upload_archive SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.27.48 [vite] (client) [console.warn] Database MySQL save failed (offline/local mode): SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.33.31 [vite] (client) [console.warn] MySQL sync failed (offline/local mode): budget_details SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.33.31 [vite] (client) [console.warn] Database MySQL save failed (offline/local mode): SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.33.31 [vite] (client) [console.warn] MySQL sync failed (offline/local mode): upload_archive SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.33.31 [vite] (client) [console.warn] Database MySQL save failed (offline/local mode): SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.34.23 [vite] (client) [console.warn] MySQL sync failed (offline/local mode): budget_details SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.34.23 [vite] (client) [console.warn] Database MySQL save failed (offline/local mode): SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.36.24 [vite] (client) [console.warn] Database MySQL save failed (offline/local mode): SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.36.24 [vite] (client) [console.warn] MySQL sync failed (offline/local mode): mom SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.37.29 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.37.29 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.37.29 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.37.29 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.37.43 [vite] (client) [console.warn] MySQL sync failed (offline/local mode): hc_mutations SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.37.58 [vite] (client) [console.warn] MySQL sync failed (offline/local mode): lembur_tad SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.38.06 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.38.06 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.38.06 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.38.06 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.41.21 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.41.21 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.41.21 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.41.21 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.41.21 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.41.21 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.41.21 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.41.21 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.41.22 [vite] (client) [console.warn] MySQL DB not initialized or local development server. Using local storage: SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.41.22 [vite] (client) [console.warn] MySQL DB not initialized or local development server. Using local storage: SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.41.29 [vite] (client) hmr update /src/App.jsx, /src/index.css
+13.41.43 [vite] (client) hmr update /src/App.jsx, /src/index.css
+13.42.05 [vite] (client) hmr update /src/App.jsx, /src/index.css
+13.42.17 [vite] (client) hmr update /src/App.jsx, /src/index.css
+13.42.17 [vite] (client) hmr update /src/App.jsx, /src/index.css
+13.42.19 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.42.19 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.42.19 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.42.19 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.42.19 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.42.19 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.42.19 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.42.19 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.42.19 [vite] (client) [console.warn] MySQL sync failed (offline/local mode): karyawan SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.42.19 [vite] (client) [console.warn] MySQL DB not initialized or local development server. Using local storage: SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.42.19 [vite] (client) [console.warn] MySQL sync failed (offline/local mode): karyawan SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.42.19 [vite] (client) [console.warn] MySQL sync failed (offline/local mode): karyawan SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.42.19 [vite] (client) [console.warn] MySQL sync failed (offline/local mode): karyawan SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.42.19 [vite] (client) [console.warn] MySQL sync failed (offline/local mode): karyawan SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.42.57 [vite] (client) hmr update /src/App.jsx, /src/index.css
+13.43.20 [vite] (client) hmr update /src/App.jsx, /src/index.css
+13.43.20 [vite] (client) hmr update /src/App.jsx, /src/index.css
+13.43.30 [vite] (client) hmr update /src/App.jsx, /src/index.css
+13.43.40 [vite] (client) hmr update /src/App.jsx, /src/index.css
+13.43.40 [vite] Internal server error: Transform failed with 1 error:
+
+[PARSE_ERROR] Unexpected token
+      ╭─[ src/App.jsx:1789:9 ]
+      │
+ 1789 │       } else if (nameLower.includes('mom') || nameLower.includes('notulen') || nameLower.includes('rapat')) {
+      │         ──┬─  
+      │           ╰─── 
+──────╯
+
+  Plugin: vite:oxc
+  File: C:/Users/ADVAN/.gemini/antigravity-ide/scratch/pertamina-dashboard/src/App.jsx
+      at transformWithOxc (file:///C:/Users/ADVAN/.gemini/antigravity-ide/scratch/pertamina-dashboard/node_modules/vite/dist/node/chunks/node.js:3344:19)
+      at TransformPluginContext.transform (file:///C:/Users/ADVAN/.gemini/antigravity-ide/scratch/pertamina-dashboard/node_modules/vite/dist/node/chunks/node.js:3415:26)
+      at EnvironmentPluginContainer.transform (file:///C:/Users/ADVAN/.gemini/antigravity-ide/scratch/pertamina-dashboard/node_modules/vite/dist/node/chunks/node.js:30387:51)
+      at async loadAndTransform (file:///C:/Users/ADVAN/.gemini/antigravity-ide/scratch/pertamina-dashboard/node_modules/vite/dist/node/chunks/node.js:24646:26)
+      at async viteTransformMiddleware (file:///C:/Users/ADVAN/.gemini/antigravity-ide/scratch/pertamina-dashboard/node_modules/vite/dist/node/chunks/node.js:24440:20)
+13.43.41 [vite] (client) [console.error] [vite] Failed to reload /src/App.jsx. This could be due to syntax errors or importing non-existent modules. (see errors above)
+13.43.51 [vite] (client) hmr update /src/App.jsx, /src/index.css
+13.44.04 [vite] (client) hmr update /src/App.jsx, /src/index.css
+13.44.14 [vite] (client) hmr update /src/App.jsx, /src/index.css
+13.44.37 [vite] (client) hmr update /src/App.jsx, /src/index.css
+13.44.45 [vite] (client) hmr update /src/App.jsx, /src/index.css
+13.45.04 [vite] (client) hmr update /src/App.jsx, /src/index.css
+13.49.37 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.49.37 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.49.37 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.49.37 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.49.37 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.49.37 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.49.37 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.49.37 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.49.37 [vite] (client) [console.warn] MySQL DB not initialized or local development server. Using local storage: SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.49.37 [vite] (client) [console.warn] MySQL DB not initialized or local development server. Using local storage: SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.50.00 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.50.00 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.50.00 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.50.00 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.53.04 [vite] (client) hmr update /src/App.jsx, /src/index.css
+13.53.04 [vite] (client) hmr update /src/App.jsx, /src/index.css
+13.53.04 [vite] Internal server error: Transform failed with 3 errors:
+
+[PARSE_ERROR] Unterminated regular expression
+      ╭─[ src/App.jsx:3983:22 ]
+      │
+ 3983 │                     </div>
+      │                      ───┬──  
+      │                         ╰──── 
+──────╯
+
+[PARSE_ERROR] Expected corresponding JSX closing tag for 'thead'.
+      ╭─[ src/App.jsx:3957:31 ]
+      │
+ 3948 │                             <thead className="bg-slate-50 border-b border-slate-200 text-slate-600 font-bold">
+      │                              ──┬──  
+      │                                ╰──── Opened here
+      │ 
+ 3957 │                             </tbody>
+      │                               ──┬──  
+      │                                 ╰──── Expected `</thead>`
+──────╯
+
+[PARSE_ERROR] Expected corresponding JSX closing tag for 'div'.
+      ╭─[ src/App.jsx:3982:25 ]
+      │
+ 3715 │                 <div className="space-y-6">
+      │                  ─┬─  
+      │                   ╰─── Opened here
+      │ 
+ 3982 │                       </table>
+      │                         ──┬──  
+      │                           ╰──── Expected `</div>`
+──────╯
+
+  Plugin: vite:oxc
+  File: C:/Users/ADVAN/.gemini/antigravity-ide/scratch/pertamina-dashboard/src/App.jsx
+      at transformWithOxc (file:///C:/Users/ADVAN/.gemini/antigravity-ide/scratch/pertamina-dashboard/node_modules/vite/dist/node/chunks/node.js:3344:19)
+      at TransformPluginContext.transform (file:///C:/Users/ADVAN/.gemini/antigravity-ide/scratch/pertamina-dashboard/node_modules/vite/dist/node/chunks/node.js:3415:26)
+      at EnvironmentPluginContainer.transform (file:///C:/Users/ADVAN/.gemini/antigravity-ide/scratch/pertamina-dashboard/node_modules/vite/dist/node/chunks/node.js:30387:51)
+      at async loadAndTransform (file:///C:/Users/ADVAN/.gemini/antigravity-ide/scratch/pertamina-dashboard/node_modules/vite/dist/node/chunks/node.js:24646:26)
+      at async viteTransformMiddleware (file:///C:/Users/ADVAN/.gemini/antigravity-ide/scratch/pertamina-dashboard/node_modules/vite/dist/node/chunks/node.js:24440:20)
+13.53.04 [vite] (client) [console.error] [vite] Failed to reload /src/App.jsx. This could be due to syntax errors or importing non-existent modules. (see errors above)
+13.53.04 [vite] Internal server error: Transform failed with 3 errors:
+
+[PARSE_ERROR] Unterminated regular expression
+      ╭─[ src/App.jsx:3983:22 ]
+      │
+ 3983 │                     </div>
+      │                      ───┬──  
+      │                         ╰──── 
+──────╯
+
+[PARSE_ERROR] Expected corresponding JSX closing tag for 'thead'.
+      ╭─[ src/App.jsx:3957:31 ]
+      │
+ 3948 │                             <thead className="bg-slate-50 border-b border-slate-200 text-slate-600 font-bold">
+      │                              ──┬──  
+      │                                ╰──── Opened here
+      │ 
+ 3957 │                             </tbody>
+      │                               ──┬──  
+      │                                 ╰──── Expected `</thead>`
+──────╯
+
+[PARSE_ERROR] Expected corresponding JSX closing tag for 'div'.
+      ╭─[ src/App.jsx:3982:25 ]
+      │
+ 3715 │                 <div className="space-y-6">
+      │                  ─┬─  
+      │                   ╰─── Opened here
+      │ 
+ 3982 │                       </table>
+      │                         ──┬──  
+      │                           ╰──── Expected `</div>`
+──────╯
+
+  Plugin: vite:oxc
+  File: C:/Users/ADVAN/.gemini/antigravity-ide/scratch/pertamina-dashboard/src/App.jsx
+      at transformWithOxc (file:///C:/Users/ADVAN/.gemini/antigravity-ide/scratch/pertamina-dashboard/node_modules/vite/dist/node/chunks/node.js:3344:19)
+      at TransformPluginContext.transform (file:///C:/Users/ADVAN/.gemini/antigravity-ide/scratch/pertamina-dashboard/node_modules/vite/dist/node/chunks/node.js:3415:26)
+      at EnvironmentPluginContainer.transform (file:///C:/Users/ADVAN/.gemini/antigravity-ide/scratch/pertamina-dashboard/node_modules/vite/dist/node/chunks/node.js:30387:51)
+      at async loadAndTransform (file:///C:/Users/ADVAN/.gemini/antigravity-ide/scratch/pertamina-dashboard/node_modules/vite/dist/node/chunks/node.js:24646:26)
+      at async viteTransformMiddleware (file:///C:/Users/ADVAN/.gemini/antigravity-ide/scratch/pertamina-dashboard/node_modules/vite/dist/node/chunks/node.js:24440:20)
+13.53.04 [vite] (client) [console.error] [vite] Failed to reload /src/App.jsx. This could be due to syntax errors or importing non-existent modules. (see errors above)
+13.54.19 [vite] (client) hmr update /src/App.jsx, /src/index.css
+13.54.19 [vite] (client) hmr update /src/App.jsx, /src/index.css
+13.54.20 [vite] Internal server error: Transform failed with 1 error:
+
+[PARSE_ERROR] Expected corresponding JSX closing tag for 'thead'.
+      ╭─[ src/App.jsx:3957:31 ]
+      │
+ 3948 │                             <thead className="bg-slate-50 border-b border-slate-200 text-slate-600 font-bold">
+      │                              ──┬──  
+      │                                ╰──── Opened here
+      │ 
+ 3957 │                             </tbody>
+      │                               ──┬──  
+      │                                 ╰──── Expected `</thead>`
+──────╯
+
+  Plugin: vite:oxc
+  File: C:/Users/ADVAN/.gemini/antigravity-ide/scratch/pertamina-dashboard/src/App.jsx
+      at transformWithOxc (file:///C:/Users/ADVAN/.gemini/antigravity-ide/scratch/pertamina-dashboard/node_modules/vite/dist/node/chunks/node.js:3344:19)
+      at TransformPluginContext.transform (file:///C:/Users/ADVAN/.gemini/antigravity-ide/scratch/pertamina-dashboard/node_modules/vite/dist/node/chunks/node.js:3415:26)
+      at EnvironmentPluginContainer.transform (file:///C:/Users/ADVAN/.gemini/antigravity-ide/scratch/pertamina-dashboard/node_modules/vite/dist/node/chunks/node.js:30387:51)
+      at async loadAndTransform (file:///C:/Users/ADVAN/.gemini/antigravity-ide/scratch/pertamina-dashboard/node_modules/vite/dist/node/chunks/node.js:24646:26)
+      at async viteTransformMiddleware (file:///C:/Users/ADVAN/.gemini/antigravity-ide/scratch/pertamina-dashboard/node_modules/vite/dist/node/chunks/node.js:24440:20)
+13.54.20 [vite] (client) [console.error] [vite] Failed to reload /src/App.jsx. This could be due to syntax errors or importing non-existent modules. (see errors above)
+13.54.20 [vite] Internal server error: Transform failed with 1 error:
+
+[PARSE_ERROR] Expected corresponding JSX closing tag for 'thead'.
+      ╭─[ src/App.jsx:3957:31 ]
+      │
+ 3948 │                             <thead className="bg-slate-50 border-b border-slate-200 text-slate-600 font-bold">
+      │                              ──┬──  
+      │                                ╰──── Opened here
+      │ 
+ 3957 │                             </tbody>
+      │                               ──┬──  
+      │                                 ╰──── Expected `</thead>`
+──────╯
+
+  Plugin: vite:oxc
+  File: C:/Users/ADVAN/.gemini/antigravity-ide/scratch/pertamina-dashboard/src/App.jsx
+      at transformWithOxc (file:///C:/Users/ADVAN/.gemini/antigravity-ide/scratch/pertamina-dashboard/node_modules/vite/dist/node/chunks/node.js:3344:19)
+      at TransformPluginContext.transform (file:///C:/Users/ADVAN/.gemini/antigravity-ide/scratch/pertamina-dashboard/node_modules/vite/dist/node/chunks/node.js:3415:26)
+      at EnvironmentPluginContainer.transform (file:///C:/Users/ADVAN/.gemini/antigravity-ide/scratch/pertamina-dashboard/node_modules/vite/dist/node/chunks/node.js:30387:51)
+      at async loadAndTransform (file:///C:/Users/ADVAN/.gemini/antigravity-ide/scratch/pertamina-dashboard/node_modules/vite/dist/node/chunks/node.js:24646:26)
+      at async viteTransformMiddleware (file:///C:/Users/ADVAN/.gemini/antigravity-ide/scratch/pertamina-dashboard/node_modules/vite/dist/node/chunks/node.js:24440:20)
+13.54.20 [vite] (client) [console.error] [vite] Failed to reload /src/App.jsx. This could be due to syntax errors or importing non-existent modules. (see errors above)
+13.55.01 [vite] (client) hmr update /src/App.jsx, /src/index.css
+13.55.01 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.55.01 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.55.01 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.55.01 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.55.02 [vite] (client) [Unhandled error] ReferenceError: genderData is not defined
+ > App src/App.jsx:3751:36
+    3749 |                            <PieChart>
+    3750 |                              <Pie 
+    3751 |                                data={genderData} 
+         |                                      ^
+    3752 |                                innerRadius={50} 
+    3753 |                                outerRadius={70} 
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25904:19
+ > renderWithHooks node_modules/react-dom/cjs/react-dom-client.development.js:7662:21
+ > updateFunctionComponent node_modules/react-dom/cjs/react-dom-client.development.js:10166:18
+ > beginWork node_modules/react-dom/cjs/react-dom-client.development.js:11778:17
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > performUnitOfWork node_modules/react-dom/cjs/react-dom-client.development.js:17641:21
+ > workLoopSync node_modules/react-dom/cjs/react-dom-client.development.js:17469:40
+ > renderRootSync node_modules/react-dom/cjs/react-dom-client.development.js:17450:10
+ > performWorkOnRoot node_modules/react-dom/cjs/react-dom-client.development.js:16583:34
+
+13.55.02 [vite] (client) [console.warn] An error occurred in the <App> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+13.55.02 [vite] (client) [console.warn] MySQL DB not initialized or local development server. Using local storage: SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.56.03 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.56.03 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.56.03 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.56.03 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.56.03 [vite] (client) [Unhandled error] ReferenceError: genderData is not defined
+ > App src/App.jsx:3751:36
+    3749 |                            <PieChart>
+    3750 |                              <Pie 
+    3751 |                                data={genderData} 
+         |                                      ^
+    3752 |                                innerRadius={50} 
+    3753 |                                outerRadius={70} 
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25904:19
+ > renderWithHooks node_modules/react-dom/cjs/react-dom-client.development.js:7662:21
+ > updateFunctionComponent node_modules/react-dom/cjs/react-dom-client.development.js:10166:18
+ > beginWork node_modules/react-dom/cjs/react-dom-client.development.js:11778:17
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > performUnitOfWork node_modules/react-dom/cjs/react-dom-client.development.js:17641:21
+ > workLoopSync node_modules/react-dom/cjs/react-dom-client.development.js:17469:40
+ > renderRootSync node_modules/react-dom/cjs/react-dom-client.development.js:17450:10
+ > performWorkOnRoot node_modules/react-dom/cjs/react-dom-client.development.js:16583:34
+
+13.56.03 [vite] (client) [console.warn] An error occurred in the <App> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+13.56.03 [vite] (client) [console.warn] MySQL DB not initialized or local development server. Using local storage: SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.56.03 [vite] (client) [console.warn] MySQL DB not initialized or local development server. Using local storage: SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.56.05 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.56.05 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.56.05 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.56.05 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.56.05 [vite] (client) [Unhandled error] ReferenceError: genderData is not defined
+ > App src/App.jsx:3751:36
+    3749 |                            <PieChart>
+    3750 |                              <Pie 
+    3751 |                                data={genderData} 
+         |                                      ^
+    3752 |                                innerRadius={50} 
+    3753 |                                outerRadius={70} 
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25904:19
+ > renderWithHooks node_modules/react-dom/cjs/react-dom-client.development.js:7662:21
+ > updateFunctionComponent node_modules/react-dom/cjs/react-dom-client.development.js:10166:18
+ > beginWork node_modules/react-dom/cjs/react-dom-client.development.js:11778:17
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > performUnitOfWork node_modules/react-dom/cjs/react-dom-client.development.js:17641:21
+ > workLoopSync node_modules/react-dom/cjs/react-dom-client.development.js:17469:40
+ > renderRootSync node_modules/react-dom/cjs/react-dom-client.development.js:17450:10
+ > performWorkOnRoot node_modules/react-dom/cjs/react-dom-client.development.js:16583:34
+
+13.56.05 [vite] (client) [console.warn] An error occurred in the <App> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+13.56.05 [vite] (client) [console.warn] MySQL DB not initialized or local development server. Using local storage: SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.56.05 [vite] (client) [console.warn] MySQL DB not initialized or local development server. Using local storage: SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.56.07 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.56.07 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.56.07 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.56.07 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.56.07 [vite] (client) [Unhandled error] ReferenceError: genderData is not defined
+ > App src/App.jsx:3751:36
+    3749 |                            <PieChart>
+    3750 |                              <Pie 
+    3751 |                                data={genderData} 
+         |                                      ^
+    3752 |                                innerRadius={50} 
+    3753 |                                outerRadius={70} 
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25904:19
+ > renderWithHooks node_modules/react-dom/cjs/react-dom-client.development.js:7662:21
+ > updateFunctionComponent node_modules/react-dom/cjs/react-dom-client.development.js:10166:18
+ > beginWork node_modules/react-dom/cjs/react-dom-client.development.js:11778:17
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > performUnitOfWork node_modules/react-dom/cjs/react-dom-client.development.js:17641:21
+ > workLoopSync node_modules/react-dom/cjs/react-dom-client.development.js:17469:40
+ > renderRootSync node_modules/react-dom/cjs/react-dom-client.development.js:17450:10
+ > performWorkOnRoot node_modules/react-dom/cjs/react-dom-client.development.js:16583:34
+
+13.56.07 [vite] (client) [console.warn] An error occurred in the <App> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+13.56.07 [vite] (client) [console.warn] MySQL DB not initialized or local development server. Using local storage: SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.56.07 [vite] (client) [console.warn] MySQL DB not initialized or local development server. Using local storage: SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.56.31 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.56.31 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.56.31 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.56.31 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.56.31 [vite] (client) [Unhandled error] ReferenceError: genderData is not defined
+ > App src/App.jsx:3751:36
+    3749 |                            <PieChart>
+    3750 |                              <Pie 
+    3751 |                                data={genderData} 
+         |                                      ^
+    3752 |                                innerRadius={50} 
+    3753 |                                outerRadius={70} 
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25904:19
+ > renderWithHooks node_modules/react-dom/cjs/react-dom-client.development.js:7662:21
+ > updateFunctionComponent node_modules/react-dom/cjs/react-dom-client.development.js:10166:18
+ > beginWork node_modules/react-dom/cjs/react-dom-client.development.js:11778:17
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > performUnitOfWork node_modules/react-dom/cjs/react-dom-client.development.js:17641:21
+ > workLoopSync node_modules/react-dom/cjs/react-dom-client.development.js:17469:40
+ > renderRootSync node_modules/react-dom/cjs/react-dom-client.development.js:17450:10
+ > performWorkOnRoot node_modules/react-dom/cjs/react-dom-client.development.js:16583:34
+
+13.56.31 [vite] (client) [console.warn] An error occurred in the <App> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+13.56.31 [vite] (client) [console.warn] MySQL DB not initialized or local development server. Using local storage: SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.56.31 [vite] (client) [console.warn] MySQL DB not initialized or local development server. Using local storage: SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.56.32 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.56.32 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.56.32 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.56.32 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.56.32 [vite] (client) [Unhandled error] ReferenceError: genderData is not defined
+ > App src/App.jsx:3751:36
+    3749 |                            <PieChart>
+    3750 |                              <Pie 
+    3751 |                                data={genderData} 
+         |                                      ^
+    3752 |                                innerRadius={50} 
+    3753 |                                outerRadius={70} 
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25904:19
+ > renderWithHooks node_modules/react-dom/cjs/react-dom-client.development.js:7662:21
+ > updateFunctionComponent node_modules/react-dom/cjs/react-dom-client.development.js:10166:18
+ > beginWork node_modules/react-dom/cjs/react-dom-client.development.js:11778:17
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > performUnitOfWork node_modules/react-dom/cjs/react-dom-client.development.js:17641:21
+ > workLoopSync node_modules/react-dom/cjs/react-dom-client.development.js:17469:40
+ > renderRootSync node_modules/react-dom/cjs/react-dom-client.development.js:17450:10
+ > performWorkOnRoot node_modules/react-dom/cjs/react-dom-client.development.js:16583:34
+
+13.56.32 [vite] (client) [console.warn] An error occurred in the <App> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+13.56.32 [vite] (client) [console.warn] MySQL DB not initialized or local development server. Using local storage: SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.56.32 [vite] (client) [console.warn] MySQL DB not initialized or local development server. Using local storage: SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.56.35 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.56.35 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.56.35 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.56.35 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.56.36 [vite] (client) [Unhandled error] ReferenceError: genderData is not defined
+ > App src/App.jsx:3751:36
+    3749 |                            <PieChart>
+    3750 |                              <Pie 
+    3751 |                                data={genderData} 
+         |                                      ^
+    3752 |                                innerRadius={50} 
+    3753 |                                outerRadius={70} 
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25904:19
+ > renderWithHooks node_modules/react-dom/cjs/react-dom-client.development.js:7662:21
+ > updateFunctionComponent node_modules/react-dom/cjs/react-dom-client.development.js:10166:18
+ > beginWork node_modules/react-dom/cjs/react-dom-client.development.js:11778:17
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > performUnitOfWork node_modules/react-dom/cjs/react-dom-client.development.js:17641:21
+ > workLoopSync node_modules/react-dom/cjs/react-dom-client.development.js:17469:40
+ > renderRootSync node_modules/react-dom/cjs/react-dom-client.development.js:17450:10
+ > performWorkOnRoot node_modules/react-dom/cjs/react-dom-client.development.js:16583:34
+
+13.56.36 [vite] (client) [console.warn] An error occurred in the <App> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+13.56.36 [vite] (client) [console.warn] MySQL DB not initialized or local development server. Using local storage: SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.56.36 [vite] (client) [console.warn] MySQL DB not initialized or local development server. Using local storage: SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.56.41 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.56.41 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.56.41 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.56.41 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.56.41 [vite] (client) [Unhandled error] ReferenceError: genderData is not defined
+ > App src/App.jsx:3751:36
+    3749 |                            <PieChart>
+    3750 |                              <Pie 
+    3751 |                                data={genderData} 
+         |                                      ^
+    3752 |                                innerRadius={50} 
+    3753 |                                outerRadius={70} 
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25904:19
+ > renderWithHooks node_modules/react-dom/cjs/react-dom-client.development.js:7662:21
+ > updateFunctionComponent node_modules/react-dom/cjs/react-dom-client.development.js:10166:18
+ > beginWork node_modules/react-dom/cjs/react-dom-client.development.js:11778:17
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > performUnitOfWork node_modules/react-dom/cjs/react-dom-client.development.js:17641:21
+ > workLoopSync node_modules/react-dom/cjs/react-dom-client.development.js:17469:40
+ > renderRootSync node_modules/react-dom/cjs/react-dom-client.development.js:17450:10
+ > performWorkOnRoot node_modules/react-dom/cjs/react-dom-client.development.js:16583:34
+
+13.56.41 [vite] (client) [console.warn] An error occurred in the <App> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+13.56.41 [vite] (client) [console.warn] MySQL DB not initialized or local development server. Using local storage: SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.56.41 [vite] (client) [console.warn] MySQL DB not initialized or local development server. Using local storage: SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.57.17 [vite] (client) hmr update /src/index.css
+13.57.18 [vite] (client) hmr update /src/index.css
+13.57.18 [vite] (client) hmr update /src/index.css
+13.57.18 [vite] (client) hmr update /src/index.css
+13.57.28 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.57.28 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.57.28 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.57.28 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.57.29 [vite] (client) [Unhandled error] ReferenceError: genderData is not defined
+ > App src/App.jsx:3751:36
+    3749 |                            <PieChart>
+    3750 |                              <Pie 
+    3751 |                                data={genderData} 
+         |                                      ^
+    3752 |                                innerRadius={50} 
+    3753 |                                outerRadius={70} 
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25904:19
+ > renderWithHooks node_modules/react-dom/cjs/react-dom-client.development.js:7662:21
+ > updateFunctionComponent node_modules/react-dom/cjs/react-dom-client.development.js:10166:18
+ > beginWork node_modules/react-dom/cjs/react-dom-client.development.js:11778:17
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > performUnitOfWork node_modules/react-dom/cjs/react-dom-client.development.js:17641:21
+ > workLoopSync node_modules/react-dom/cjs/react-dom-client.development.js:17469:40
+ > renderRootSync node_modules/react-dom/cjs/react-dom-client.development.js:17450:10
+ > performWorkOnRoot node_modules/react-dom/cjs/react-dom-client.development.js:16583:34
+
+13.57.29 [vite] (client) [console.warn] An error occurred in the <App> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+13.57.29 [vite] (client) [console.warn] MySQL DB not initialized or local development server. Using local storage: SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+13.57.29 [vite] (client) [console.warn] MySQL DB not initialized or local development server. Using local storage: SyntaxError: Unexpected token '<', "<?php
+head"... is not valid JSON
+14.04.49 [vite] (client) hmr update /src/App.jsx, /src/index.css

@@ -1,0 +1,342 @@
+
+> pertamina-dashboard@0.0.0 dev
+> vite
+
+
+  VITE v8.0.16  ready in 633 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+13.53.52 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.53.52 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.53.52 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.53.52 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.54.19 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.54.19 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.54.19 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.54.19 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.55.00 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.55.00 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.55.00 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.55.00 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.56.37 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.56.37 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.56.37 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+13.56.37 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+14.00.23 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+14.00.23 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+14.00.23 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+14.00.23 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+14.00.27 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+14.00.27 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+14.00.27 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+14.00.27 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+14.02.56 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+14.02.56 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+14.02.56 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+14.02.56 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+14.03.13 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+14.03.13 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+14.03.13 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+14.03.13 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+14.09.53 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+14.09.53 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+14.09.53 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+14.09.53 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+14.10.02 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+14.10.02 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+14.10.02 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+14.10.02 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+14.11.19 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+14.11.19 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+14.11.19 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+14.11.19 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+14.11.28 [vite] (client) hmr update /src/App.jsx, /src/index.css
+14.11.36 [vite] (client) hmr update /src/App.jsx, /src/index.css
+14.11.43 [vite] (client) hmr update /src/App.jsx, /src/index.css
+14.11.44 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+14.11.44 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+14.11.44 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+14.11.44 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+14.12.06 [vite] (client) hmr update /src/App.jsx, /src/index.css
+14.12.07 [vite] (client) [Unhandled error] ReferenceError: handleCsvUpload is not defined
+ > App src/App.jsx:806:18
+    804 |          accept=".csv"
+    805 |          className="hidden"
+    806 |          onChange={handleCsvUpload}
+        |                    ^
+    807 |        />
+    808 |  
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25904:19
+ > renderWithHooks node_modules/react-dom/cjs/react-dom-client.development.js:7662:21
+ > updateFunctionComponent node_modules/react-dom/cjs/react-dom-client.development.js:10166:18
+ > beginWork node_modules/react-dom/cjs/react-dom-client.development.js:11778:17
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > performUnitOfWork node_modules/react-dom/cjs/react-dom-client.development.js:17641:21
+ > workLoopSync node_modules/react-dom/cjs/react-dom-client.development.js:17469:40
+ > renderRootSync node_modules/react-dom/cjs/react-dom-client.development.js:17450:10
+ > performWorkOnRoot node_modules/react-dom/cjs/react-dom-client.development.js:16583:34
+
+14.12.07 [vite] (client) [console.warn] An error occurred in the <App> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+14.12.36 [vite] (client) hmr update /src/App.jsx, /src/index.css
+14.12.36 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+14.12.36 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+14.12.36 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+14.12.36 [vite] (client) [console.warn] The width(-1) and height(-1) of chart should be greater than 0,
+       please check the style of container, or the props width(100%) and height(100%),
+       or add a minWidth(0) or minHeight(undefined) or use aspect(undefined) to control the
+       height and width.
+14.12.42 [vite] (client) hmr update /src/App.jsx, /src/index.css
+14.12.49 [vite] (client) hmr update /src/App.jsx, /src/index.css
+14.13.03 [vite] (client) hmr update /src/App.jsx, /src/index.css
+14.13.26 [vite] (client) hmr update /src/App.jsx, /src/index.css
+14.49.34 [vite] (client) hmr update /src/App.jsx, /src/index.css
+14.49.47 [vite] (client) hmr update /src/App.jsx, /src/index.css
+14.50.04 [vite] (client) hmr update /src/App.jsx, /src/index.css
+14.50.17 [vite] (client) hmr update /src/App.jsx, /src/index.css
+14.50.24 [vite] (client) hmr update /src/App.jsx, /src/index.css
+14.50.33 [vite] (client) hmr update /src/App.jsx, /src/index.css
+14.50.54 [vite] (client) hmr update /src/App.jsx, /src/index.css
+14.51.23 [vite] (client) hmr update /src/App.jsx, /src/index.css
+14.53.39 [vite] (client) hmr update /src/App.jsx, /src/index.css
+14.53.48 [vite] (client) hmr update /src/App.jsx, /src/index.css
+14.53.58 [vite] (client) hmr update /src/App.jsx, /src/index.css
+14.54.08 [vite] (client) hmr update /src/App.jsx, /src/index.css
+14.54.19 [vite] (client) hmr update /src/App.jsx, /src/index.css
+14.54.29 [vite] (client) hmr update /src/App.jsx, /src/index.css
+14.54.59 [vite] (client) hmr update /src/App.jsx, /src/index.css
+14.55.07 [vite] (client) hmr update /src/App.jsx, /src/index.css
+14.55.37 [vite] (client) hmr update /src/App.jsx, /src/index.css
+14.56.21 [vite] (client) hmr update /src/App.jsx, /src/index.css
+15.04.02 [vite] (client) hmr update /src/App.jsx, /src/index.css
+15.04.32 [vite] (client) hmr update /src/App.jsx, /src/index.css
+15.04.46 [vite] (client) hmr update /src/App.jsx, /src/index.css
+15.05.05 [vite] (client) hmr update /src/App.jsx, /src/index.css
+15.05.12 [vite] (client) hmr update /src/App.jsx, /src/index.css
+15.05.27 [vite] (client) hmr update /src/App.jsx, /src/index.css
+15.21.10 [vite] (client) hmr update /src/App.jsx, /src/index.css
+15.29.40 [vite] (client) hmr update /src/App.jsx, /src/index.css
+15.29.44 [vite] (client) hmr update /src/App.jsx, /src/index.css
+15.29.53 [vite] (client) hmr update /src/App.jsx, /src/index.css
+15.36.38 [vite] (client) hmr update /src/App.jsx, /src/index.css
+15.36.44 [vite] (client) hmr update /src/App.jsx, /src/index.css
+15.42.48 [vite] (client) hmr update /src/App.jsx, /src/index.css
+15.56.08 [vite] (client) hmr update /src/App.jsx, /src/index.css
+16.02.46 [vite] (client) hmr update /src/App.jsx, /src/index.css
+16.03.01 [vite] (client) hmr update /src/App.jsx, /src/index.css
+16.03.34 [vite] (client) hmr update /src/App.jsx, /src/index.css
+16.04.12 [vite] (client) hmr update /src/App.jsx, /src/index.css
+16.04.43 [vite] (client) hmr update /src/App.jsx, /src/index.css
+16.05.00 [vite] (client) hmr update /src/App.jsx, /src/index.css
+16.05.32 [vite] (client) hmr update /src/App.jsx, /src/index.css
+16.05.51 [vite] (client) hmr update /src/App.jsx, /src/index.css
+16.06.22 [vite] (client) hmr update /src/App.jsx, /src/index.css
+16.06.54 [vite] (client) hmr update /src/App.jsx, /src/index.css
+07.48.26 [vite] (client) hmr update /src/App.jsx, /src/index.css
+07.48.27 [vite] (client) hmr update /src/App.jsx, /src/index.css
+07.49.06 [vite] (client) hmr update /src/App.jsx, /src/index.css
+07.49.06 [vite] (client) hmr update /src/App.jsx, /src/index.css
+07.49.18 [vite] (client) hmr update /src/App.jsx, /src/index.css
+07.50.12 [vite] (client) hmr update /src/App.jsx, /src/index.css
+07.50.12 [vite] (client) hmr update /src/App.jsx, /src/index.css
+09.02.19 [vite] (client) hmr update /src/App.jsx, /src/index.css
+09.02.19 [vite] (client) hmr update /src/App.jsx, /src/index.css
+09.02.52 [vite] (client) hmr update /src/App.jsx, /src/index.css
+09.03.06 [vite] (client) hmr update /src/App.jsx, /src/index.css
+09.22.02 [vite] (client) hmr update /src/App.jsx, /src/index.css
+09.22.02 [vite] (client) hmr update /src/App.jsx, /src/index.css
+09.22.25 [vite] (client) hmr update /src/App.jsx, /src/index.css
+09.22.44 [vite] (client) hmr update /src/App.jsx, /src/index.css
+09.23.13 [vite] (client) hmr update /src/App.jsx, /src/index.css
+09.23.30 [vite] (client) hmr update /src/App.jsx, /src/index.css
+09.47.24 [vite] (client) hmr update /src/App.jsx, /src/index.css
+09.47.24 [vite] (client) hmr update /src/App.jsx, /src/index.css
+10.00.39 [vite] (client) hmr update /src/App.jsx, /src/index.css
+10.01.50 [vite] (client) hmr update /src/App.jsx, /src/index.css
+10.01.50 [vite] (client) hmr update /src/App.jsx, /src/index.css
+10.05.37 [vite] (client) hmr update /src/App.jsx, /src/index.css
+10.05.37 [vite] (client) hmr update /src/App.jsx, /src/index.css
+10.06.01 [vite] (client) hmr update /src/App.jsx, /src/index.css
+10.06.47 [vite] (client) hmr update /src/App.jsx, /src/index.css
+10.17.22 [vite] (client) hmr update /src/App.jsx, /src/index.css
+10.17.22 [vite] (client) hmr update /src/App.jsx, /src/index.css
+10.18.30 [vite] (client) hmr update /src/App.jsx, /src/index.css
+10.18.30 [vite] (client) hmr update /src/App.jsx, /src/index.css
+10.19.07 [vite] (client) hmr update /src/App.jsx, /src/index.css
+10.20.09 [vite] (client) hmr update /src/App.jsx, /src/index.css
+10.21.21 [vite] (client) hmr update /src/App.jsx, /src/index.css
+10.22.06 [vite] (client) hmr update /src/App.jsx, /src/index.css
+10.58.23 [vite] (client) hmr update /src/App.jsx, /src/index.css
+10.58.23 [vite] (client) hmr update /src/App.jsx, /src/index.css
+11.11.26 [vite] (client) hmr update /src/App.jsx, /src/index.css
+11.11.26 [vite] (client) hmr update /src/App.jsx, /src/index.css
+11.11.56 [vite] (client) hmr update /src/App.jsx, /src/index.css
+11.30.52 [vite] (client) hmr update /src/App.jsx, /src/index.css
+11.30.52 [vite] (client) hmr update /src/App.jsx, /src/index.css
+11.31.04 [vite] (client) hmr update /src/App.jsx, /src/index.css
+11.31.20 [vite] (client) hmr update /src/App.jsx, /src/index.css
+11.31.41 [vite] (client) hmr update /src/App.jsx, /src/index.css
+11.32.07 [vite] (client) hmr update /src/App.jsx, /src/index.css
+11.33.35 [vite] (client) hmr update /src/App.jsx, /src/index.css
+11.33.35 [vite] (client) hmr update /src/App.jsx, /src/index.css
+11.34.06 [vite] (client) hmr update /src/App.jsx, /src/index.css
+11.34.48 [vite] (client) hmr update /src/App.jsx, /src/index.css
+11.34.48 [vite] (client) hmr update /src/App.jsx, /src/index.css
+11.35.27 [vite] (client) hmr update /src/App.jsx, /src/index.css

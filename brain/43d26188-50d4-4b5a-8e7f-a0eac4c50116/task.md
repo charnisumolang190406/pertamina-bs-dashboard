@@ -1,0 +1,10 @@
+- [x] Update `lemburData` mock data in `src/App.jsx` with 16-month data
+- [x] Import `ReferenceLine` from `'recharts'` in `src/App.jsx`
+- [x] Update LineChart in Executive Dashboard to use `ReferenceLine` for dividing 2025/2026
+- [x] Add manual add/reset states for Budgeting & IT Asset in `src/App.jsx`
+- [x] Modify SCM, Budget, and IT Asset handlers to call wrapper sync functions
+- [x] Add IT Asset database controls (Kosongkan, Reset, Tambah Manual)
+- [x] Add delete capability (Aksi column) to IT Asset table
+- [x] Implement Budget & IT Asset manual input modal components in JSX
+- [x] Redesign Login screen inside `src/App.jsx` to a premium split-screen layout using `/pge_lahendong.png`
+- [x] Verify compiling using `npm run build`
